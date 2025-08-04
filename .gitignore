@@ -1,0 +1,38 @@
+# 📁 Виртуальное окружение
+venv/
+.env
+.env.*
+
+# 🐍 Python кэш и временные файлы
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+
+# 🔧 IDE/редактор
+.vscode/
+.idea/
+
+# 📦 Установочные пакеты
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 💻 OS-specific
+.DS_Store
+Thumbs.db
+
+# ⚙️ Тестовые/проверочные данные
+*.sqlite3
+*.db
+*.bak
+
+# 📸 Файлы изображений или модели (если есть)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
